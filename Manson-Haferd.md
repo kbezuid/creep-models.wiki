@@ -1,0 +1,1 @@
+![Manson-Haferd Equation](https://latex.codecogs.com/gif.latex?P_{MH}(\sigma)&space;=&space;\farc{log(t)-log(t_a)}{T-T_a})
