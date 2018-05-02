@@ -4,3 +4,6 @@ The Manson-Haferd model assumes that the logarithm of time varies linearly with 
 
 ![Manson-Haferd Equation](https://latex.codecogs.com/gif.latex?P_{MH}&space;=&space;f(\sigma)&space;=&space;\frac{log(t)-log(t_a)}{T-T_a})
 
+* ![Parameter](https://latex.codecogs.com/gif.latex?P_{MH}&space;,&space;t_a,&space;T_a) : Are the Manson-Haferd paramter, time and temperature contants.
+
+
