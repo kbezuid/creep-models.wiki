@@ -10,7 +10,7 @@ The parameters ![MHParameters](https://latex.codecogs.com/gif.latex?log(t_a),&sp
 
 After the Manson-Haferd parameters are obtained, a mastercurve in the form :  
 ![mc](https://latex.codecogs.com/gif.latex?f%28%5Csigma%29%20%3D%20A%20&plus;%20Blog%28%5Csigma%29%20&plus;%20Clog%5E2%28%5Csigma%29%20&plus;%20Dlog%5E3%28%5Csigma%29%20&plus;%20Elog%5E4%28%5Csigma%29)  
-is fitted to either only the iso-stress data or all the creep data, depending on the user choice
+is fitted to either only the iso-stress data or all the creep data, depending on the user choice.
 
 
 
