@@ -1,0 +1,1 @@
+![mseq](https://latex.codecogs.com/gif.latex?P_%7BMS%7D%20%3D%20f%28%5Csigma%29%20%3D%20log%28t%29%20&plus;%20C_%7BMS%7DT)
